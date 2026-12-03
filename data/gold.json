@@ -1,52 +1,52 @@
 {
-  "updatedAt": "2026-12-02T11:09:02.921633+00:00",
+  "updatedAt": "2026-12-03T13:30:50.196838+00:00",
   "count": 22,
   "items": [
     {
       "symbol": "18ayar",
       "titleFa": "طلای ۱۸ عیار (هر گرم)",
-      "priceTomans": 26140200,
-      "changePercentage24h": 1.28,
+      "priceTomans": 26837600,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "TGJU"
     },
     {
       "symbol": "24ayar",
       "titleFa": "طلای ۲۴ عیار (هر گرم)",
-      "priceTomans": 34853200,
-      "changePercentage24h": 1.28,
+      "priceTomans": 35783100,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "TGJU"
     },
     {
       "symbol": "sekkeh",
       "titleFa": "سکه تمام بهار آزادی (امامی)",
-      "priceTomans": 265265000,
-      "changePercentage24h": 1.47,
+      "priceTomans": 268985000,
+      "changePercentage24h": 1.3,
       "category": "gold",
       "source": "TGJU"
     },
     {
       "symbol": "bahar",
       "titleFa": "سکه بهار آزادی (طرح قدیم)",
-      "priceTomans": 258000000,
-      "changePercentage24h": 1.58,
+      "priceTomans": 261030000,
+      "changePercentage24h": 1.28,
       "category": "gold",
       "source": "TGJU"
     },
     {
       "symbol": "nim",
       "titleFa": "نیم سکه بهار آزادی",
-      "priceTomans": 140280000,
-      "changePercentage24h": 1.18,
+      "priceTomans": 140990000,
+      "changePercentage24h": 0.42,
       "category": "gold",
       "source": "TGJU"
     },
     {
       "symbol": "rob",
       "titleFa": "ربع سکه بهار آزادی",
-      "priceTomans": 75990000,
-      "changePercentage24h": 1.23,
+      "priceTomans": 77000000,
+      "changePercentage24h": 0.88,
       "category": "gold",
       "source": "TGJU"
     },
@@ -61,120 +61,120 @@
     {
       "symbol": "abshodeh",
       "titleFa": "طلای آب‌شده (مثقال)",
-      "priceTomans": 113225000,
-      "changePercentage24h": 1.28,
+      "priceTomans": 116246000,
+      "changePercentage24h": 1.83,
       "category": "gold",
       "source": "TGJU"
     },
     {
       "symbol": "ons",
       "titleFa": "انس جهانی طلا (دلار)",
-      "priceTomans": 3627,
-      "changePercentage24h": 0.34,
+      "priceTomans": 3772,
+      "changePercentage24h": 2.92,
       "category": "gold",
       "source": "TGJU"
     },
     {
       "symbol": "parsian_100",
       "titleFa": "سکه پارسیان ۱۰۰ سوت",
-      "priceTomans": 2674020,
-      "changePercentage24h": 1.28,
+      "priceTomans": 2743760,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_1000",
       "titleFa": "سکه پارسیان ۱ گرمی (۱۰۰۰ سوت)",
-      "priceTomans": 26200200,
-      "changePercentage24h": 1.28,
+      "priceTomans": 26897600,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_1200",
       "titleFa": "سکه پارسیان ۱.۲ گرمی",
-      "priceTomans": 31428240,
-      "changePercentage24h": 1.28,
+      "priceTomans": 32265120,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_1500",
       "titleFa": "سکه پارسیان ۱.۵ گرمی",
-      "priceTomans": 39270300,
-      "changePercentage24h": 1.28,
+      "priceTomans": 40316400,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_200",
       "titleFa": "سکه پارسیان ۲۰۰ سوت",
-      "priceTomans": 5288040,
-      "changePercentage24h": 1.28,
+      "priceTomans": 5427520,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_2000",
       "titleFa": "سکه پارسیان ۲ گرمی",
-      "priceTomans": 52340400,
-      "changePercentage24h": 1.28,
+      "priceTomans": 53735200,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_300",
       "titleFa": "سکه پارسیان ۳۰۰ سوت",
-      "priceTomans": 7902060,
-      "changePercentage24h": 1.28,
+      "priceTomans": 8111280,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_400",
       "titleFa": "سکه پارسیان ۴۰۰ سوت",
-      "priceTomans": 10516080,
-      "changePercentage24h": 1.28,
+      "priceTomans": 10795040,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_500",
       "titleFa": "سکه پارسیان ۵۰۰ سوت (نیم گرم)",
-      "priceTomans": 13130100,
-      "changePercentage24h": 1.28,
+      "priceTomans": 13478800,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_600",
       "titleFa": "سکه پارسیان ۶۰۰ سوت",
-      "priceTomans": 15744120,
-      "changePercentage24h": 1.28,
+      "priceTomans": 16162560,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_700",
       "titleFa": "سکه پارسیان ۷۰۰ سوت",
-      "priceTomans": 18358140,
-      "changePercentage24h": 1.28,
+      "priceTomans": 18846320,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_800",
       "titleFa": "سکه پارسیان ۸۰۰ سوت",
-      "priceTomans": 20972160,
-      "changePercentage24h": 1.28,
+      "priceTomans": 21530080,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     },
     {
       "symbol": "parsian_900",
       "titleFa": "سکه پارسیان ۹۰۰ سوت",
-      "priceTomans": 23586180,
-      "changePercentage24h": 1.28,
+      "priceTomans": 24213840,
+      "changePercentage24h": 1.85,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
     }
