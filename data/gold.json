@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:56:52.568232+00:00",
+  "updatedAt": "2026-12-08T02:53:57.860714+00:00",
   "count": 22,
   "items": [
     {
@@ -69,8 +69,8 @@
     {
       "symbol": "ons",
       "titleFa": "انس جهانی طلا (دلار)",
-      "priceTomans": 3797,
-      "changePercentage24h": 0.0,
+      "priceTomans": 3768,
+      "changePercentage24h": 0.78,
       "category": "gold",
       "source": "TGJU"
     },
