@@ -1,172 +1,172 @@
 {
-  "updatedAt": "2026-12-19T15:55:26.450118+00:00",
+  "updatedAt": "2026-12-19T19:39:21.613373+00:00",
   "count": 21,
   "items": [
     {
       "symbol": "usd",
       "titleFa": "دلار آمریکا (آزاد)",
-      "priceTomans": 286500,
-      "changePercentage24h": 0.0,
+      "priceTomans": 287500,
+      "changePercentage24h": 0.35,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "eur",
       "titleFa": "یورو اروپا",
-      "priceTomans": 310420,
-      "changePercentage24h": 0.0,
+      "priceTomans": 309340,
+      "changePercentage24h": 0.35,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "gbp",
       "titleFa": "پوند انگلیس",
-      "priceTomans": 369700,
-      "changePercentage24h": 0.0,
+      "priceTomans": 369840,
+      "changePercentage24h": 0.04,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "aed",
       "titleFa": "درهم امارات",
-      "priceTomans": 78881,
-      "changePercentage24h": 0.0,
+      "priceTomans": 78957,
+      "changePercentage24h": 0.1,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "try",
       "titleFa": "لیر ترکیه",
-      "priceTomans": 5640,
-      "changePercentage24h": 0.0,
+      "priceTomans": 5650,
+      "changePercentage24h": 0.18,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "cad",
       "titleFa": "دلار کانادا",
-      "priceTomans": 200340,
-      "changePercentage24h": 0.0,
+      "priceTomans": 200800,
+      "changePercentage24h": 0.23,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "aud",
       "titleFa": "دلار استرالیا",
-      "priceTomans": 186110,
-      "changePercentage24h": 0.0,
+      "priceTomans": 187100,
+      "changePercentage24h": 0.53,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "cny",
       "titleFa": "یوان چین",
-      "priceTomans": 43120,
-      "changePercentage24h": 0.0,
+      "priceTomans": 43190,
+      "changePercentage24h": 0.16,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "kwd",
       "titleFa": "دینار کویت",
-      "priceTomans": 926480,
-      "changePercentage24h": 0.0,
+      "priceTomans": 938730,
+      "changePercentage24h": 1.32,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "iqd",
       "titleFa": "صد دینار عراق",
-      "priceTomans": 185,
-      "changePercentage24h": 0.0,
+      "priceTomans": 186,
+      "changePercentage24h": 0.11,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "amd",
       "titleFa": "درام ارمنستان",
-      "priceTomans": 781,
-      "changePercentage24h": 0.0,
+      "priceTomans": 782,
+      "changePercentage24h": 0.13,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "azn",
       "titleFa": "منات آذربایجان",
-      "priceTomans": 170020,
-      "changePercentage24h": 0.0,
+      "priceTomans": 170200,
+      "changePercentage24h": 0.11,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "chf",
       "titleFa": "فرانک سوئیس",
-      "priceTomans": 333390,
-      "changePercentage24h": 0.0,
+      "priceTomans": 333370,
+      "changePercentage24h": 0.01,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "gel",
       "titleFa": "لاری گرجستان",
-      "priceTomans": 111600,
-      "changePercentage24h": 0.0,
+      "priceTomans": 111750,
+      "changePercentage24h": 0.13,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "inr",
       "titleFa": "روپیه هند",
-      "priceTomans": 3132,
-      "changePercentage24h": 0.0,
+      "priceTomans": 3129,
+      "changePercentage24h": 0.1,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "jpy",
       "titleFa": "صد ین ژاپن",
-      "priceTomans": 179488,
-      "changePercentage24h": 0.0,
+      "priceTomans": 179106,
+      "changePercentage24h": 0.21,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "omr",
       "titleFa": "ریال عمان",
-      "priceTomans": 752390,
-      "changePercentage24h": 0.0,
+      "priceTomans": 752930,
+      "changePercentage24h": 0.07,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "pkr",
       "titleFa": "روپیه پاکستان",
-      "priceTomans": 1032,
-      "changePercentage24h": 0.0,
+      "priceTomans": 1033,
+      "changePercentage24h": 0.12,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "qar",
       "titleFa": "ریال قطر",
-      "priceTomans": 78880,
-      "changePercentage24h": 0.0,
+      "priceTomans": 78770,
+      "changePercentage24h": 0.14,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "rub",
       "titleFa": "روبل روسیه",
-      "priceTomans": 3499,
-      "changePercentage24h": 0.0,
+      "priceTomans": 3445,
+      "changePercentage24h": 1.57,
       "category": "fiat",
       "source": "TGJU"
     },
     {
       "symbol": "sar",
       "titleFa": "ریال عربستان",
-      "priceTomans": 77103,
-      "changePercentage24h": 0.0,
+      "priceTomans": 77182,
+      "changePercentage24h": 0.1,
       "category": "fiat",
       "source": "TGJU"
     }
