@@ -2,9 +2,9 @@
   "metadata": {
     "name": "sarv-rates",
     "version": "1.0",
-    "updatedAt": "2026-12-24T21:53:14.303095+00:00",
-    "timestamp": 1798149194,
-    "count": 196,
+    "updatedAt": "2026-12-25T02:17:22.649817+00:00",
+    "timestamp": 1798165042,
+    "count": 192,
     "sources": [
       "Wallex API",
       "TGJU Widget API",
@@ -24,56 +24,48 @@
     "ondo": {
       "symbol": "ondo",
       "titleFa": "اوندو - تومان (ONDO)",
-      "priceTomans": 48063,
-      "changePercentage24h": 2.52,
-      "category": "crypto",
-      "source": "Wallex"
-    },
-    "kaito": {
-      "symbol": "kaito",
-      "titleFa": "کایتو - تومان (KAITO)",
-      "priceTomans": 31852,
-      "changePercentage24h": 0.0,
+      "priceTomans": 47500,
+      "changePercentage24h": -1.3,
       "category": "crypto",
       "source": "Wallex"
     },
     "t": {
       "symbol": "t",
       "titleFa": "ترشولد - تومان (T)",
-      "priceTomans": 1019,
-      "changePercentage24h": 16.32,
+      "priceTomans": 979,
+      "changePercentage24h": -3.93,
       "category": "crypto",
       "source": "Wallex"
     },
     "fet": {
       "symbol": "fet",
       "titleFa": "فچ ای‌آی - تومان (FET)",
-      "priceTomans": 23490,
-      "changePercentage24h": -0.11,
+      "priceTomans": 23627,
+      "changePercentage24h": 0.97,
       "category": "crypto",
       "source": "Wallex"
     },
     "mmt": {
       "symbol": "mmt",
       "titleFa": "مومنتوم - تومان (MMT)",
-      "priceTomans": 46078,
-      "changePercentage24h": 5.99,
+      "priceTomans": 44000,
+      "changePercentage24h": -1.62,
       "category": "crypto",
       "source": "Wallex"
     },
     "sand": {
       "symbol": "sand",
       "titleFa": "سندباکس - تومان (SAND)",
-      "priceTomans": 8243,
-      "changePercentage24h": 3.02,
+      "priceTomans": 8443,
+      "changePercentage24h": 4.73,
       "category": "crypto",
       "source": "Wallex"
     },
     "lrc": {
       "symbol": "lrc",
       "titleFa": "لوپرینگ - تومان (LRC)",
-      "priceTomans": 1564,
-      "changePercentage24h": 0.41,
+      "priceTomans": 1588,
+      "changePercentage24h": 1.92,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -81,15 +73,15 @@
       "symbol": "band",
       "titleFa": "بند - تومان (BAND)",
       "priceTomans": 37630,
-      "changePercentage24h": -0.31,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
     "jst": {
       "symbol": "jst",
       "titleFa": "جاست - تومان (JST)",
-      "priceTomans": 49413,
-      "changePercentage24h": 0.23,
+      "priceTomans": 49448,
+      "changePercentage24h": 0.3,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -112,24 +104,24 @@
     "slvon": {
       "symbol": "slvon",
       "titleFa": "گواهی نقره دیجیتال - تومان (SLVON)",
-      "priceTomans": 11150056,
-      "changePercentage24h": 1.0,
+      "priceTomans": 11154060,
+      "changePercentage24h": 1.07,
       "category": "crypto",
       "source": "Wallex"
     },
     "render": {
       "symbol": "render",
       "titleFa": "رندر - تومان (RENDER)",
-      "priceTomans": 305133,
-      "changePercentage24h": -0.66,
+      "priceTomans": 311288,
+      "changePercentage24h": 1.34,
       "category": "crypto",
       "source": "Wallex"
     },
     "flow": {
       "symbol": "flow",
       "titleFa": "فلو - تومان (FLOW)",
-      "priceTomans": 3950,
-      "changePercentage24h": 14.16,
+      "priceTomans": 3993,
+      "changePercentage24h": 9.4,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -145,15 +137,15 @@
       "symbol": "soon",
       "titleFa": "سون - تومان (SOON)",
       "priceTomans": 55167,
-      "changePercentage24h": 0.29,
+      "changePercentage24h": -1.43,
       "category": "crypto",
       "source": "Wallex"
     },
     "1bbabydoge": {
       "symbol": "1bbabydoge",
       "titleFa": "۱میلیارد بیبی دوج - تومان (1BBABYDOGE)",
-      "priceTomans": 64336,
-      "changePercentage24h": 1.94,
+      "priceTomans": 64999,
+      "changePercentage24h": 2.99,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -161,7 +153,15 @@
       "symbol": "pepe",
       "titleFa": "پپه - تومان (PEPE)",
       "priceTomans": 1,
-      "changePercentage24h": -0.35,
+      "changePercentage24h": 0.24,
+      "category": "crypto",
+      "source": "Wallex"
+    },
+    "zora": {
+      "symbol": "zora",
+      "titleFa": "زورا - تومان (ZORA)",
+      "priceTomans": 1065,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -176,8 +176,8 @@
     "chz": {
       "symbol": "chz",
       "titleFa": "چیلیز - تومان (CHZ)",
-      "priceTomans": 1926,
-      "changePercentage24h": 3.33,
+      "priceTomans": 1969,
+      "changePercentage24h": 5.18,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -185,7 +185,7 @@
       "symbol": "imx",
       "titleFa": "ایمیوتبل - تومان (IMX)",
       "priceTomans": 21000,
-      "changePercentage24h": 6.58,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -193,7 +193,7 @@
       "symbol": "kmno",
       "titleFa": "کامینو فایننس - تومان (KMNO)",
       "priceTomans": 4800,
-      "changePercentage24h": -3.88,
+      "changePercentage24h": -4.0,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -201,55 +201,55 @@
       "symbol": "edu",
       "titleFa": "اوپن کامپوس - تومان (EDU)",
       "priceTomans": 10423,
-      "changePercentage24h": 3.65,
+      "changePercentage24h": 2.4,
       "category": "crypto",
       "source": "Wallex"
     },
     "turbo": {
       "symbol": "turbo",
       "titleFa": "توربو - تومان (TURBO)",
-      "priceTomans": 140,
-      "changePercentage24h": 6.87,
+      "priceTomans": 138,
+      "changePercentage24h": 1.47,
       "category": "crypto",
       "source": "Wallex"
     },
     "wld": {
       "symbol": "wld",
       "titleFa": "ورلد کوین - تومان (WLD)",
-      "priceTomans": 75000,
-      "changePercentage24h": 1.33,
+      "priceTomans": 77500,
+      "changePercentage24h": 3.19,
       "category": "crypto",
       "source": "Wallex"
     },
     "xaut": {
       "symbol": "xaut",
       "titleFa": "تترگلد - تومان (XAUT)",
-      "priceTomans": 1056360897,
-      "changePercentage24h": 0.65,
+      "priceTomans": 1056822422,
+      "changePercentage24h": 0.39,
       "category": "crypto",
       "source": "Wallex"
     },
     "xrp": {
       "symbol": "xrp",
       "titleFa": "ریپل - تومان (XRP)",
-      "priceTomans": 232242,
-      "changePercentage24h": 3.96,
+      "priceTomans": 238500,
+      "changePercentage24h": 5.8,
       "category": "crypto",
       "source": "Wallex"
     },
     "ape": {
       "symbol": "ape",
       "titleFa": "ایپ کوین - تومان (APE)",
-      "priceTomans": 14565,
-      "changePercentage24h": -1.75,
+      "priceTomans": 14711,
+      "changePercentage24h": 0.97,
       "category": "crypto",
       "source": "Wallex"
     },
     "atom": {
       "symbol": "atom",
       "titleFa": "کازماس - تومان (ATOM)",
-      "priceTomans": 276436,
-      "changePercentage24h": 0.31,
+      "priceTomans": 285033,
+      "changePercentage24h": 4.13,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -257,39 +257,39 @@
       "symbol": "rune",
       "titleFa": "ثور چین - تومان (RUNE)",
       "priceTomans": 138941,
-      "changePercentage24h": 2.12,
+      "changePercentage24h": 0.41,
       "category": "crypto",
       "source": "Wallex"
     },
     "usoon": {
       "symbol": "usoon",
       "titleFa": "گواهی نفت دیجیتال - تومان (USOON)",
-      "priceTomans": 40642023,
-      "changePercentage24h": 1.19,
+      "priceTomans": 39927983,
+      "changePercentage24h": 0.38,
       "category": "crypto",
       "source": "Wallex"
     },
     "doge": {
       "symbol": "doge",
       "titleFa": "دوج کوین - تومان (DOGE)",
-      "priceTomans": 14531,
-      "changePercentage24h": 0.91,
+      "priceTomans": 14720,
+      "changePercentage24h": 1.71,
       "category": "crypto",
       "source": "Wallex"
     },
     "near": {
       "symbol": "near",
       "titleFa": "نیر پروتکل - تومان (NEAR)",
-      "priceTomans": 636361,
-      "changePercentage24h": -0.33,
+      "priceTomans": 660000,
+      "changePercentage24h": 2.43,
       "category": "crypto",
       "source": "Wallex"
     },
     "sahara": {
       "symbol": "sahara",
       "titleFa": "ساهارا ای‌آی - تومان (SAHARA)",
-      "priceTomans": 1095,
-      "changePercentage24h": 1.01,
+      "priceTomans": 1111,
+      "changePercentage24h": 2.49,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -297,23 +297,23 @@
       "symbol": "mask",
       "titleFa": "ماسک نتورک - تومان (MASK)",
       "priceTomans": 64506,
-      "changePercentage24h": 1.22,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
     "eth": {
       "symbol": "eth",
       "titleFa": "اتریوم - تومان (ETH)",
-      "priceTomans": 453492229,
-      "changePercentage24h": 2.54,
+      "priceTomans": 460045683,
+      "changePercentage24h": 2.97,
       "category": "crypto",
       "source": "Wallex"
     },
     "morpho": {
       "symbol": "morpho",
       "titleFa": "مورفو - تومان (MORPHO)",
-      "priceTomans": 437000,
-      "changePercentage24h": -2.76,
+      "priceTomans": 449000,
+      "changePercentage24h": -0.09,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -329,47 +329,47 @@
       "symbol": "skl",
       "titleFa": "اسکیل - تومان (SKL)",
       "priceTomans": 691,
-      "changePercentage24h": 1.47,
+      "changePercentage24h": 1.32,
       "category": "crypto",
       "source": "Wallex"
     },
     "tia": {
       "symbol": "tia",
       "titleFa": "سلستیا - تومان (TIA)",
-      "priceTomans": 71250,
-      "changePercentage24h": 1.58,
+      "priceTomans": 70333,
+      "changePercentage24h": -2.15,
       "category": "crypto",
       "source": "Wallex"
     },
     "hmstr": {
       "symbol": "hmstr",
       "titleFa": "همستر کامبت - تومان (HMSTR)",
-      "priceTomans": 29,
-      "changePercentage24h": 2.11,
+      "priceTomans": 30,
+      "changePercentage24h": 4.98,
       "category": "crypto",
       "source": "Wallex"
     },
     "pengu": {
       "symbol": "pengu",
       "titleFa": "پاجی پنگوئن - تومان (PENGU)",
-      "priceTomans": 976,
-      "changePercentage24h": 3.17,
+      "priceTomans": 982,
+      "changePercentage24h": 2.19,
       "category": "crypto",
       "source": "Wallex"
     },
     "pols": {
       "symbol": "pols",
       "titleFa": "پولکا استارتر - تومان (POLS)",
-      "priceTomans": 9859,
-      "changePercentage24h": 0.0,
+      "priceTomans": 9691,
+      "changePercentage24h": -1.32,
       "category": "crypto",
       "source": "Wallex"
     },
     "btc": {
       "symbol": "btc",
       "titleFa": "بیت کوین - تومان (BTC)",
-      "priceTomans": 14144477349,
-      "changePercentage24h": 3.56,
+      "priceTomans": 14398530210,
+      "changePercentage24h": 4.93,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -377,15 +377,15 @@
       "symbol": "alice",
       "titleFa": "آلیس - تومان (ALICE)",
       "priceTomans": 24233,
-      "changePercentage24h": 1.51,
+      "changePercentage24h": 3.31,
       "category": "crypto",
       "source": "Wallex"
     },
     "dydx": {
       "symbol": "dydx",
       "titleFa": "دی وای دی ایکس - تومان (DYDX)",
-      "priceTomans": 15776,
-      "changePercentage24h": -0.33,
+      "priceTomans": 16056,
+      "changePercentage24h": 2.92,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -393,39 +393,31 @@
       "symbol": "neiro",
       "titleFa": "نیرو - تومان (NEIRO)",
       "priceTomans": 12,
-      "changePercentage24h": 0.0,
+      "changePercentage24h": 2.31,
       "category": "crypto",
       "source": "Wallex"
     },
     "linea": {
       "symbol": "linea",
       "titleFa": "لینیا - تومان (LINEA)",
-      "priceTomans": 473,
-      "changePercentage24h": 0.42,
+      "priceTomans": 487,
+      "changePercentage24h": 1.67,
       "category": "crypto",
       "source": "Wallex"
     },
     "xpl": {
       "symbol": "xpl",
       "titleFa": "پلاسما - تومان (XPL)",
-      "priceTomans": 7285,
-      "changePercentage24h": -2.23,
-      "category": "crypto",
-      "source": "Wallex"
-    },
-    "mnt": {
-      "symbol": "mnt",
-      "titleFa": "منتل - تومان (MNT)",
-      "priceTomans": 56325,
-      "changePercentage24h": 0.0,
+      "priceTomans": 7117,
+      "changePercentage24h": -4.48,
       "category": "crypto",
       "source": "Wallex"
     },
     "meme": {
       "symbol": "meme",
       "titleFa": "میم کوین - تومان (MEME)",
-      "priceTomans": 109,
-      "changePercentage24h": 7.92,
+      "priceTomans": 107,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -440,40 +432,40 @@
     "tnsr": {
       "symbol": "tnsr",
       "titleFa": "تنسور - تومان (TNSR)",
-      "priceTomans": 3880,
-      "changePercentage24h": -2.41,
+      "priceTomans": 3979,
+      "changePercentage24h": 4.71,
       "category": "crypto",
       "source": "Wallex"
     },
     "pol": {
       "symbol": "pol",
       "titleFa": "پل (متیک) - تومان (POL)",
-      "priceTomans": 16823,
-      "changePercentage24h": 2.77,
+      "priceTomans": 16713,
+      "changePercentage24h": -0.11,
       "category": "crypto",
       "source": "Wallex"
     },
     "arb": {
       "symbol": "arb",
       "titleFa": "اربیتروم - تومان (ARB)",
-      "priceTomans": 31180,
-      "changePercentage24h": 0.71,
+      "priceTomans": 31706,
+      "changePercentage24h": 2.36,
       "category": "crypto",
       "source": "Wallex"
     },
     "prove": {
       "symbol": "prove",
       "titleFa": "ساکسینکت - تومان (PROVE)",
-      "priceTomans": 31282,
-      "changePercentage24h": 5.28,
+      "priceTomans": 31204,
+      "changePercentage24h": 5.02,
       "category": "crypto",
       "source": "Wallex"
     },
     "bnb": {
       "symbol": "bnb",
       "titleFa": "بایننس کوین - تومان (BNB)",
-      "priceTomans": 133788455,
-      "changePercentage24h": 1.31,
+      "priceTomans": 136077004,
+      "changePercentage24h": 2.94,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -481,95 +473,87 @@
       "symbol": "virtual",
       "titleFa": "ویرچوال پروتکل - تومان (VIRTUAL)",
       "priceTomans": 96335,
-      "changePercentage24h": 5.12,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
     "toshi": {
       "symbol": "toshi",
       "titleFa": "توشی - تومان (TOSHI)",
-      "priceTomans": 19,
-      "changePercentage24h": 3.68,
+      "priceTomans": 20,
+      "changePercentage24h": -2.83,
       "category": "crypto",
       "source": "Wallex"
     },
     "bome": {
       "symbol": "bome",
       "titleFa": " بوک آف میم - تومان (BOME)",
-      "priceTomans": 125,
-      "changePercentage24h": 1.38,
+      "priceTomans": 126,
+      "changePercentage24h": 1.12,
       "category": "crypto",
       "source": "Wallex"
     },
     "enj": {
       "symbol": "enj",
       "titleFa": "انجین کوین - تومان (ENJ)",
-      "priceTomans": 4488,
-      "changePercentage24h": -0.95,
+      "priceTomans": 4567,
+      "changePercentage24h": 0.02,
       "category": "crypto",
       "source": "Wallex"
     },
     "avax": {
       "symbol": "avax",
       "titleFa": "اوالانچ - تومان (AVAX)",
-      "priceTomans": 1733903,
-      "changePercentage24h": -1.41,
+      "priceTomans": 1725503,
+      "changePercentage24h": 1.7,
       "category": "crypto",
       "source": "Wallex"
     },
     "bat": {
       "symbol": "bat",
       "titleFa": "بیسیک اتنشن توکن - تومان (BAT)",
-      "priceTomans": 18350,
-      "changePercentage24h": -3.42,
+      "priceTomans": 20300,
+      "changePercentage24h": 10.63,
       "category": "crypto",
       "source": "Wallex"
     },
     "gram": {
       "symbol": "gram",
       "titleFa": "گرام - تومان (GRAM)",
-      "priceTomans": 215011,
-      "changePercentage24h": 0.47,
+      "priceTomans": 216009,
+      "changePercentage24h": 3.22,
       "category": "crypto",
       "source": "Wallex"
     },
     "copxon": {
       "symbol": "copxon",
       "titleFa": "گواهی مس دیجیتال - تومان (COPXON)",
-      "priceTomans": 18418500,
-      "changePercentage24h": 0.24,
-      "category": "crypto",
-      "source": "Wallex"
-    },
-    "uma": {
-      "symbol": "uma",
-      "titleFa": "اوما - تومان (UMA)",
-      "priceTomans": 62496,
-      "changePercentage24h": -0.03,
+      "priceTomans": 18799999,
+      "changePercentage24h": 1.36,
       "category": "crypto",
       "source": "Wallex"
     },
     "crv": {
       "symbol": "crv",
       "titleFa": "کرو دائو توکن - تومان (CRV)",
-      "priceTomans": 38275,
-      "changePercentage24h": -3.48,
+      "priceTomans": 38929,
+      "changePercentage24h": -2.03,
       "category": "crypto",
       "source": "Wallex"
     },
     "sei": {
       "symbol": "sei",
       "titleFa": "سی - تومان (SEI)",
-      "priceTomans": 9107,
-      "changePercentage24h": 3.09,
+      "priceTomans": 8855,
+      "changePercentage24h": -0.85,
       "category": "crypto",
       "source": "Wallex"
     },
     "floki": {
       "symbol": "floki",
       "titleFa": "فلوکی اینو - تومان (FLOKI)",
-      "priceTomans": 4,
-      "changePercentage24h": -0.35,
+      "priceTomans": 5,
+      "changePercentage24h": 0.28,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -577,7 +561,7 @@
       "symbol": "cake",
       "titleFa": "پنکیک سواپ - تومان (CAKE)",
       "priceTomans": 430000,
-      "changePercentage24h": 1.63,
+      "changePercentage24h": 1.97,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -585,7 +569,7 @@
       "symbol": "dogs",
       "titleFa": "داگز - تومان (DOGS)",
       "priceTomans": 6,
-      "changePercentage24h": 0.63,
+      "changePercentage24h": 3.37,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -593,23 +577,23 @@
       "symbol": "icp",
       "titleFa": "اینترنت کامپیوتر - تومان (ICP)",
       "priceTomans": 416702,
-      "changePercentage24h": 0.23,
+      "changePercentage24h": -0.77,
       "category": "crypto",
       "source": "Wallex"
     },
     "celr": {
       "symbol": "celr",
       "titleFa": "سلر نتورک - تومان (CELR)",
-      "priceTomans": 467,
-      "changePercentage24h": 7.6,
+      "priceTomans": 470,
+      "changePercentage24h": 8.29,
       "category": "crypto",
       "source": "Wallex"
     },
     "dexe": {
       "symbol": "dexe",
       "titleFa": "دکسی - تومان (DEXE)",
-      "priceTomans": 248477,
-      "changePercentage24h": -2.04,
+      "priceTomans": 253000,
+      "changePercentage24h": 1.71,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -624,16 +608,16 @@
     "bico": {
       "symbol": "bico",
       "titleFa": "بایکونومی - تومان (BICO)",
-      "priceTomans": 2098,
-      "changePercentage24h": 1.6,
+      "priceTomans": 2075,
+      "changePercentage24h": 0.73,
       "category": "crypto",
       "source": "Wallex"
     },
     "flr": {
       "symbol": "flr",
       "titleFa": "فلِر - تومان (FLR)",
-      "priceTomans": 1173,
-      "changePercentage24h": 2.18,
+      "priceTomans": 1167,
+      "changePercentage24h": 1.66,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -648,24 +632,24 @@
     "dash": {
       "symbol": "dash",
       "titleFa": "دَش - تومان (DASH)",
-      "priceTomans": 8577585,
-      "changePercentage24h": 0.81,
+      "priceTomans": 8812900,
+      "changePercentage24h": 5.13,
       "category": "crypto",
       "source": "Wallex"
     },
     "pump": {
       "symbol": "pump",
       "titleFa": "پامپ فان - تومان (PUMP)",
-      "priceTomans": 877,
-      "changePercentage24h": 11.58,
+      "priceTomans": 941,
+      "changePercentage24h": 16.89,
       "category": "crypto",
       "source": "Wallex"
     },
     "aevo": {
       "symbol": "aevo",
       "titleFa": "آئوو - تومان (AEVO)",
-      "priceTomans": 4139,
-      "changePercentage24h": -0.84,
+      "priceTomans": 4394,
+      "changePercentage24h": 5.27,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -673,7 +657,7 @@
       "symbol": "sushi",
       "titleFa": "سوشی سواپ - تومان (SUSHI)",
       "priceTomans": 38825,
-      "changePercentage24h": 2.28,
+      "changePercentage24h": 0.35,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -685,43 +669,35 @@
       "category": "crypto",
       "source": "Wallex"
     },
-    "people": {
-      "symbol": "people",
-      "titleFa": "کانستیتوشن دائو - تومان (PEOPLE)",
-      "priceTomans": 1221,
-      "changePercentage24h": 0.0,
-      "category": "crypto",
-      "source": "Wallex"
-    },
     "strk": {
       "symbol": "strk",
       "titleFa": "استارک نت - تومان (STRK)",
-      "priceTomans": 18985,
-      "changePercentage24h": 19.07,
+      "priceTomans": 19260,
+      "changePercentage24h": 23.04,
       "category": "crypto",
       "source": "Wallex"
     },
     "not": {
       "symbol": "not",
       "titleFa": "نات کوین - تومان (NOT)",
-      "priceTomans": 83,
-      "changePercentage24h": 3.37,
+      "priceTomans": 84,
+      "changePercentage24h": -3.47,
       "category": "crypto",
       "source": "Wallex"
     },
     "zec": {
       "symbol": "zec",
       "titleFa": "زی کش - تومان (ZEC)",
-      "priceTomans": 220877658,
-      "changePercentage24h": 6.53,
+      "priceTomans": 237700000,
+      "changePercentage24h": 15.16,
       "category": "crypto",
       "source": "Wallex"
     },
     "ray": {
       "symbol": "ray",
       "titleFa": "ریدیوم - تومان (RAY)",
-      "priceTomans": 370996,
-      "changePercentage24h": 3.19,
+      "priceTomans": 376884,
+      "changePercentage24h": -1.38,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -729,15 +705,15 @@
       "symbol": "layer",
       "titleFa": "سولیر - تومان (LAYER)",
       "priceTomans": 10129,
-      "changePercentage24h": 1.27,
+      "changePercentage24h": 0.44,
       "category": "crypto",
       "source": "Wallex"
     },
     "trb": {
       "symbol": "trb",
       "titleFa": "تلور - تومان (TRB)",
-      "priceTomans": 3572823,
-      "changePercentage24h": 3.79,
+      "priceTomans": 3541671,
+      "changePercentage24h": 1.0,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -745,15 +721,15 @@
       "symbol": "a",
       "titleFa": "والتا - تومان (A)",
       "priceTomans": 16345,
-      "changePercentage24h": 1.42,
+      "changePercentage24h": 1.2,
       "category": "crypto",
       "source": "Wallex"
     },
     "ena": {
       "symbol": "ena",
       "titleFa": "اتنا - تومان (ENA)",
-      "priceTomans": 37400,
-      "changePercentage24h": 0.3,
+      "priceTomans": 38210,
+      "changePercentage24h": 4.56,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -768,16 +744,16 @@
     "w": {
       "symbol": "w",
       "titleFa": "W - تومان (W)",
-      "priceTomans": 1857,
-      "changePercentage24h": 0.49,
+      "priceTomans": 1866,
+      "changePercentage24h": 0.97,
       "category": "crypto",
       "source": "Wallex"
     },
     "trx": {
       "symbol": "trx",
       "titleFa": "ترون - تومان (TRX)",
-      "priceTomans": 83870,
-      "changePercentage24h": 1.3,
+      "priceTomans": 83634,
+      "changePercentage24h": 0.94,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -785,47 +761,47 @@
       "symbol": "eigen",
       "titleFa": "آیگن لیر - تومان (EIGEN)",
       "priceTomans": 20486,
-      "changePercentage24h": -5.16,
+      "changePercentage24h": -4.34,
       "category": "crypto",
       "source": "Wallex"
     },
     "sui": {
       "symbol": "sui",
       "titleFa": "سالمونشن - تومان (SUI)",
-      "priceTomans": 166699,
-      "changePercentage24h": 0.24,
+      "priceTomans": 171009,
+      "changePercentage24h": 3.38,
       "category": "crypto",
       "source": "Wallex"
     },
     "bch": {
       "symbol": "bch",
       "titleFa": "بیت کوین کش - تومان (BCH)",
-      "priceTomans": 53307133,
-      "changePercentage24h": 0.64,
+      "priceTomans": 53613492,
+      "changePercentage24h": 0.77,
       "category": "crypto",
       "source": "Wallex"
     },
     "tao": {
       "symbol": "tao",
       "titleFa": "بیتنسور - تومان (TAO)",
-      "priceTomans": 49300045,
-      "changePercentage24h": 0.47,
+      "priceTomans": 49677615,
+      "changePercentage24h": 1.24,
       "category": "crypto",
       "source": "Wallex"
     },
     "cati": {
       "symbol": "cati",
       "titleFa": "کتیزن - تومان (CATI)",
-      "priceTomans": 12312,
-      "changePercentage24h": 11.93,
+      "priceTomans": 12500,
+      "changePercentage24h": 13.64,
       "category": "crypto",
       "source": "Wallex"
     },
     "ltc": {
       "symbol": "ltc",
       "titleFa": "لایت کوین - تومان (LTC)",
-      "priceTomans": 12394716,
-      "changePercentage24h": 1.14,
+      "priceTomans": 12383285,
+      "changePercentage24h": 1.54,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -833,7 +809,7 @@
       "symbol": "ungon",
       "titleFa": "گواهی گاز طبیعی دیجیتال - تومان (UNGON)",
       "priceTomans": 2958912,
-      "changePercentage24h": -1.53,
+      "changePercentage24h": -1.44,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -848,56 +824,56 @@
     "hype": {
       "symbol": "hype",
       "titleFa": "هایپر لیکویید - تومان (HYPE)",
-      "priceTomans": 20144841,
-      "changePercentage24h": 1.76,
+      "priceTomans": 20460390,
+      "changePercentage24h": 1.66,
       "category": "crypto",
       "source": "Wallex"
     },
     "major": {
       "symbol": "major",
       "titleFa": "میجر - تومان (MAJOR)",
-      "priceTomans": 5333,
-      "changePercentage24h": -7.89,
+      "priceTomans": 5615,
+      "changePercentage24h": 2.07,
       "category": "crypto",
       "source": "Wallex"
     },
     "super": {
       "symbol": "super",
       "titleFa": "سوپرورس - تومان (SUPER)",
-      "priceTomans": 26000,
-      "changePercentage24h": 0.0,
+      "priceTomans": 26764,
+      "changePercentage24h": 0.92,
       "category": "crypto",
       "source": "Wallex"
     },
     "xmr": {
       "symbol": "xmr",
       "titleFa": "مونرو - تومان (XMR)",
-      "priceTomans": 114000000,
-      "changePercentage24h": 16.92,
+      "priceTomans": 110099898,
+      "changePercentage24h": 12.92,
       "category": "crypto",
       "source": "Wallex"
     },
     "giggle": {
       "symbol": "giggle",
       "titleFa": "گیگل فاند - تومان (GIGGLE)",
-      "priceTomans": 5460907,
-      "changePercentage24h": 20.07,
+      "priceTomans": 4623424,
+      "changePercentage24h": 1.66,
       "category": "crypto",
       "source": "Wallex"
     },
     "uni": {
       "symbol": "uni",
       "titleFa": "یونی سوآپ - تومان (UNI)",
-      "priceTomans": 1277651,
-      "changePercentage24h": -0.29,
+      "priceTomans": 1301299,
+      "changePercentage24h": 1.53,
       "category": "crypto",
       "source": "Wallex"
     },
     "zil": {
       "symbol": "zil",
       "titleFa": "زیلیکا - تومان (ZIL)",
-      "priceTomans": 316,
-      "changePercentage24h": 8.22,
+      "priceTomans": 304,
+      "changePercentage24h": -1.3,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -912,8 +888,8 @@
     "jup": {
       "symbol": "jup",
       "titleFa": "ژوپیتر - تومان (JUP)",
-      "priceTomans": 57389,
-      "changePercentage24h": -3.19,
+      "priceTomans": 57806,
+      "changePercentage24h": -2.49,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -928,8 +904,8 @@
     "hbar": {
       "symbol": "hbar",
       "titleFa": "هدرا هشگراف - تومان (HBAR)",
-      "priceTomans": 13604,
-      "changePercentage24h": 3.19,
+      "priceTomans": 14007,
+      "changePercentage24h": 3.76,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -937,7 +913,7 @@
       "symbol": "bonk",
       "titleFa": "بونک - تومان (BONK)",
       "priceTomans": 1,
-      "changePercentage24h": -2.54,
+      "changePercentage24h": 0.82,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -945,7 +921,7 @@
       "symbol": "etc",
       "titleFa": "اتریوم کلاسیک - تومان (ETC)",
       "priceTomans": 1448348,
-      "changePercentage24h": 1.22,
+      "changePercentage24h": -0.54,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -960,16 +936,16 @@
     "ada": {
       "symbol": "ada",
       "titleFa": "کاردانو - تومان (ADA)",
-      "priceTomans": 37830,
-      "changePercentage24h": 2.46,
+      "priceTomans": 38268,
+      "changePercentage24h": 3.43,
       "category": "crypto",
       "source": "Wallex"
     },
     "paxg": {
       "symbol": "paxg",
       "titleFa": "پکس گلد - تومان (PAXG)",
-      "priceTomans": 1055716291,
-      "changePercentage24h": 0.44,
+      "priceTomans": 1046400987,
+      "changePercentage24h": -0.45,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -977,15 +953,15 @@
       "symbol": "syrup",
       "titleFa": "میپل فایننس - تومان (SYRUP)",
       "priceTomans": 19999,
-      "changePercentage24h": 5.65,
+      "changePercentage24h": 5.56,
       "category": "crypto",
       "source": "Wallex"
     },
     "cookie": {
       "symbol": "cookie",
       "titleFa": "کوکی - تومان (COOKIE)",
-      "priceTomans": 1907,
-      "changePercentage24h": 8.23,
+      "priceTomans": 1883,
+      "changePercentage24h": 4.44,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -993,7 +969,15 @@
       "symbol": "aioz",
       "titleFa": "آیوز نتورک - تومان (AIOZ)",
       "priceTomans": 18120,
-      "changePercentage24h": 3.86,
+      "changePercentage24h": 2.69,
+      "category": "crypto",
+      "source": "Wallex"
+    },
+    "slp": {
+      "symbol": "slp",
+      "titleFa": "اسموث لاو پوشن - تومان (SLP)",
+      "priceTomans": 109,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -1001,31 +985,23 @@
       "symbol": "gmt",
       "titleFa": "استپ اِن - تومان (GMT)",
       "priceTomans": 1277,
-      "changePercentage24h": 2.65,
+      "changePercentage24h": 0.95,
       "category": "crypto",
       "source": "Wallex"
     },
     "bank": {
       "symbol": "bank",
       "titleFa": "لورنزو پروتکل - تومان (BANK)",
-      "priceTomans": 3859,
-      "changePercentage24h": 3.99,
+      "priceTomans": 3890,
+      "changePercentage24h": 3.57,
       "category": "crypto",
       "source": "Wallex"
     },
     "sol": {
       "symbol": "sol",
       "titleFa": "سولانا - تومان (SOL)",
-      "priceTomans": 17571133,
-      "changePercentage24h": 2.6,
-      "category": "crypto",
-      "source": "Wallex"
-    },
-    "lpt": {
-      "symbol": "lpt",
-      "titleFa": "لایوپیر - تومان (LPT)",
-      "priceTomans": 210327,
-      "changePercentage24h": 0.84,
+      "priceTomans": 17922014,
+      "changePercentage24h": 4.09,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -1033,7 +1009,7 @@
       "symbol": "shib",
       "titleFa": "شیبا - تومان (SHIB)",
       "priceTomans": 1,
-      "changePercentage24h": 0.58,
+      "changePercentage24h": 1.78,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -1048,24 +1024,24 @@
     "dot": {
       "symbol": "dot",
       "titleFa": "پولکادات - تومان (DOT)",
-      "priceTomans": 160863,
-      "changePercentage24h": 0.0,
+      "priceTomans": 163204,
+      "changePercentage24h": 0.61,
       "category": "crypto",
       "source": "Wallex"
     },
     "apt": {
       "symbol": "apt",
       "titleFa": "اپتوس - تومان (APT)",
-      "priceTomans": 106006,
-      "changePercentage24h": 0.35,
+      "priceTomans": 102736,
+      "changePercentage24h": -2.74,
       "category": "crypto",
       "source": "Wallex"
     },
     "kas": {
       "symbol": "kas",
       "titleFa": "کسپا - تومان (KAS)",
-      "priceTomans": 6947,
-      "changePercentage24h": 5.26,
+      "priceTomans": 7083,
+      "changePercentage24h": 7.32,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -1080,8 +1056,8 @@
     "sky": {
       "symbol": "sky",
       "titleFa": "اسکای - تومان (SKY)",
-      "priceTomans": 12418,
-      "changePercentage24h": -3.65,
+      "priceTomans": 12790,
+      "changePercentage24h": -0.77,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -1089,7 +1065,7 @@
       "symbol": "osmo",
       "titleFa": "اوسموسیس - تومان (OSMO)",
       "priceTomans": 6790,
-      "changePercentage24h": -2.99,
+      "changePercentage24h": 3.02,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -1104,7 +1080,7 @@
     "kaia": {
       "symbol": "kaia",
       "titleFa": "کایا - تومان (KAIA)",
-      "priceTomans": 7495,
+      "priceTomans": 7764,
       "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
@@ -1112,8 +1088,8 @@
     "usdc": {
       "symbol": "usdc",
       "titleFa": "یو اس دی کوین - تومان (USDC)",
-      "priceTomans": 292390,
-      "changePercentage24h": 0.3,
+      "priceTomans": 292066,
+      "changePercentage24h": 0.31,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -1121,7 +1097,7 @@
       "symbol": "ath",
       "titleFa": "ایتیر - تومان (ATH)",
       "priceTomans": 803,
-      "changePercentage24h": 3.36,
+      "changePercentage24h": -0.32,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -1136,16 +1112,16 @@
     "one": {
       "symbol": "one",
       "titleFa": "هارمونی - تومان (ONE)",
-      "priceTomans": 260,
-      "changePercentage24h": -0.8,
+      "priceTomans": 265,
+      "changePercentage24h": 2.36,
       "category": "crypto",
       "source": "Wallex"
     },
     "gala": {
       "symbol": "gala",
       "titleFa": "گالا - تومان (GALA)",
-      "priceTomans": 303,
-      "changePercentage24h": 16.09,
+      "priceTomans": 277,
+      "changePercentage24h": 6.13,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -1160,40 +1136,32 @@
     "form": {
       "symbol": "form",
       "titleFa": "فور - تومان (FORM)",
-      "priceTomans": 39428,
-      "changePercentage24h": 5.62,
+      "priceTomans": 40079,
+      "changePercentage24h": 7.48,
       "category": "crypto",
       "source": "Wallex"
     },
     "link": {
       "symbol": "link",
       "titleFa": "چین لینک - تومان (LINK)",
-      "priceTomans": 2260404,
-      "changePercentage24h": 1.17,
+      "priceTomans": 2309968,
+      "changePercentage24h": 2.15,
       "category": "crypto",
       "source": "Wallex"
     },
     "s": {
       "symbol": "s",
       "titleFa": "سونیک - تومان (S)",
-      "priceTomans": 7355,
-      "changePercentage24h": -1.78,
+      "priceTomans": 7404,
+      "changePercentage24h": 0.27,
       "category": "crypto",
       "source": "Wallex"
     },
     "algo": {
       "symbol": "algo",
       "titleFa": "الگورند - تومان (ALGO)",
-      "priceTomans": 32561,
-      "changePercentage24h": 2.3,
-      "category": "crypto",
-      "source": "Wallex"
-    },
-    "avnt": {
-      "symbol": "avnt",
-      "titleFa": "اوانتیس - تومان (AVNT)",
-      "priceTomans": 15305,
-      "changePercentage24h": 0.0,
+      "priceTomans": 32926,
+      "changePercentage24h": 5.06,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -1201,23 +1169,23 @@
       "symbol": "aixbt",
       "titleFa": "ای‌آی‌ایکس‌بی‌تی - تومان (AIXBT)",
       "priceTomans": 3098,
-      "changePercentage24h": 0.65,
+      "changePercentage24h": -0.23,
       "category": "crypto",
       "source": "Wallex"
     },
     "cvc": {
       "symbol": "cvc",
       "titleFa": "سیویک - تومان (CVC)",
-      "priceTomans": 2836,
-      "changePercentage24h": -1.95,
+      "priceTomans": 2756,
+      "changePercentage24h": -4.71,
       "category": "crypto",
       "source": "Wallex"
     },
     "fil": {
       "symbol": "fil",
       "titleFa": "فایل کوین - تومان (FIL)",
-      "priceTomans": 129742,
-      "changePercentage24h": -2.88,
+      "priceTomans": 129516,
+      "changePercentage24h": -0.42,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -1225,22 +1193,22 @@
       "symbol": "aave",
       "titleFa": "آوه - تومان (AAVE)",
       "priceTomans": 27434816,
-      "changePercentage24h": 1.71,
+      "changePercentage24h": 1.85,
       "category": "crypto",
       "source": "Wallex"
     },
     "agld": {
       "symbol": "agld",
       "titleFa": "ادونچر گلد - تومان (AGLD)",
-      "priceTomans": 31176,
-      "changePercentage24h": 0.79,
+      "priceTomans": 31000,
+      "changePercentage24h": -1.6,
       "category": "crypto",
       "source": "Wallex"
     },
     "usd": {
       "symbol": "usd",
       "titleFa": "دلار آمریکا (آزاد)",
-      "priceTomans": 289500,
+      "priceTomans": 289710,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1248,7 +1216,7 @@
     "18ayar": {
       "symbol": "18ayar",
       "titleFa": "طلای ۱۸ عیار (هر گرم)",
-      "priceTomans": 25036900,
+      "priceTomans": 24931400,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1256,7 +1224,7 @@
     "24ayar": {
       "symbol": "24ayar",
       "titleFa": "طلای ۲۴ عیار (هر گرم)",
-      "priceTomans": 33382200,
+      "priceTomans": 33241600,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1272,7 +1240,7 @@
     "abshodeh": {
       "symbol": "abshodeh",
       "titleFa": "طلای آب‌شده (مثقال)",
-      "priceTomans": 108454000,
+      "priceTomans": 107963000,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1280,7 +1248,7 @@
     "nim": {
       "symbol": "nim",
       "titleFa": "نیم سکه بهار آزادی",
-      "priceTomans": 130270000,
+      "priceTomans": 130530000,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1288,15 +1256,15 @@
     "ons": {
       "symbol": "ons",
       "titleFa": "انس جهانی طلا (دلار)",
-      "priceTomans": 3603,
-      "changePercentage24h": 0.27,
+      "priceTomans": 3639,
+      "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
     },
     "aed": {
       "symbol": "aed",
       "titleFa": "درهم امارات",
-      "priceTomans": 79093,
+      "priceTomans": 79234,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1304,7 +1272,7 @@
     "amd": {
       "symbol": "amd",
       "titleFa": "درام ارمنستان",
-      "priceTomans": 811,
+      "priceTomans": 789,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1312,7 +1280,7 @@
     "aud": {
       "symbol": "aud",
       "titleFa": "دلار استرالیا",
-      "priceTomans": 188460,
+      "priceTomans": 189320,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1320,7 +1288,7 @@
     "azn": {
       "symbol": "azn",
       "titleFa": "منات آذربایجان",
-      "priceTomans": 170460,
+      "priceTomans": 170780,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1328,7 +1296,7 @@
     "cad": {
       "symbol": "cad",
       "titleFa": "دلار کانادا",
-      "priceTomans": 202070,
+      "priceTomans": 202340,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1336,7 +1304,7 @@
     "chf": {
       "symbol": "chf",
       "titleFa": "فرانک سوئیس",
-      "priceTomans": 335570,
+      "priceTomans": 336250,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1344,7 +1312,7 @@
     "cny": {
       "symbol": "cny",
       "titleFa": "یوان چین",
-      "priceTomans": 43240,
+      "priceTomans": 43490,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1352,7 +1320,7 @@
     "eur": {
       "symbol": "eur",
       "titleFa": "یورو اروپا",
-      "priceTomans": 310700,
+      "priceTomans": 311220,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1360,7 +1328,7 @@
     "gbp": {
       "symbol": "gbp",
       "titleFa": "پوند انگلیس",
-      "priceTomans": 370720,
+      "priceTomans": 371270,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1368,7 +1336,7 @@
     "gel": {
       "symbol": "gel",
       "titleFa": "لاری گرجستان",
-      "priceTomans": 111980,
+      "priceTomans": 112180,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1376,7 +1344,7 @@
     "inr": {
       "symbol": "inr",
       "titleFa": "روپیه هند",
-      "priceTomans": 3127,
+      "priceTomans": 3128,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1392,7 +1360,7 @@
     "jpy": {
       "symbol": "jpy",
       "titleFa": "صد ین ژاپن",
-      "priceTomans": 179605,
+      "priceTomans": 179568,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1400,7 +1368,7 @@
     "kwd": {
       "symbol": "kwd",
       "titleFa": "دینار کویت",
-      "priceTomans": 930110,
+      "priceTomans": 931590,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1408,7 +1376,7 @@
     "omr": {
       "symbol": "omr",
       "titleFa": "ریال عمان",
-      "priceTomans": 754230,
+      "priceTomans": 755560,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1424,7 +1392,7 @@
     "qar": {
       "symbol": "qar",
       "titleFa": "ریال قطر",
-      "priceTomans": 78720,
+      "priceTomans": 79050,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1432,7 +1400,7 @@
     "rub": {
       "symbol": "rub",
       "titleFa": "روبل روسیه",
-      "priceTomans": 3509,
+      "priceTomans": 3544,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1440,7 +1408,7 @@
     "sar": {
       "symbol": "sar",
       "titleFa": "ریال عربستان",
-      "priceTomans": 77311,
+      "priceTomans": 77449,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1448,7 +1416,7 @@
     "try": {
       "symbol": "try",
       "titleFa": "لیر ترکیه",
-      "priceTomans": 5630,
+      "priceTomans": 5640,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1456,7 +1424,7 @@
     "rob": {
       "symbol": "rob",
       "titleFa": "ربع سکه بهار آزادی",
-      "priceTomans": 72430000,
+      "priceTomans": 72270000,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1464,7 +1432,7 @@
     "bahar": {
       "symbol": "bahar",
       "titleFa": "سکه بهار آزادی (طرح قدیم)",
-      "priceTomans": 246500000,
+      "priceTomans": 246390000,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1472,7 +1440,7 @@
     "sekkeh": {
       "symbol": "sekkeh",
       "titleFa": "سکه تمام بهار آزادی (امامی)",
-      "priceTomans": 252260000,
+      "priceTomans": 251620000,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1480,7 +1448,7 @@
     "parsian_100": {
       "symbol": "parsian_100",
       "titleFa": "سکه پارسیان ۱۰۰ سوت",
-      "priceTomans": 2563690,
+      "priceTomans": 2553140,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1488,7 +1456,7 @@
     "parsian_200": {
       "symbol": "parsian_200",
       "titleFa": "سکه پارسیان ۲۰۰ سوت",
-      "priceTomans": 5067380,
+      "priceTomans": 5046280,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1496,7 +1464,7 @@
     "parsian_300": {
       "symbol": "parsian_300",
       "titleFa": "سکه پارسیان ۳۰۰ سوت",
-      "priceTomans": 7571070,
+      "priceTomans": 7539420,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1504,7 +1472,7 @@
     "parsian_400": {
       "symbol": "parsian_400",
       "titleFa": "سکه پارسیان ۴۰۰ سوت",
-      "priceTomans": 10074760,
+      "priceTomans": 10032560,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1512,7 +1480,7 @@
     "parsian_500": {
       "symbol": "parsian_500",
       "titleFa": "سکه پارسیان ۵۰۰ سوت (نیم گرم)",
-      "priceTomans": 12578450,
+      "priceTomans": 12525700,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1520,7 +1488,7 @@
     "parsian_600": {
       "symbol": "parsian_600",
       "titleFa": "سکه پارسیان ۶۰۰ سوت",
-      "priceTomans": 15082140,
+      "priceTomans": 15018840,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1528,7 +1496,7 @@
     "parsian_700": {
       "symbol": "parsian_700",
       "titleFa": "سکه پارسیان ۷۰۰ سوت",
-      "priceTomans": 17585830,
+      "priceTomans": 17511980,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1536,7 +1504,7 @@
     "parsian_800": {
       "symbol": "parsian_800",
       "titleFa": "سکه پارسیان ۸۰۰ سوت",
-      "priceTomans": 20089520,
+      "priceTomans": 20005120,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1544,7 +1512,7 @@
     "parsian_900": {
       "symbol": "parsian_900",
       "titleFa": "سکه پارسیان ۹۰۰ سوت",
-      "priceTomans": 22593210,
+      "priceTomans": 22498260,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1552,7 +1520,7 @@
     "parsian_1000": {
       "symbol": "parsian_1000",
       "titleFa": "سکه پارسیان ۱ گرمی (۱۰۰۰ سوت)",
-      "priceTomans": 25096900,
+      "priceTomans": 24991400,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1560,7 +1528,7 @@
     "parsian_1200": {
       "symbol": "parsian_1200",
       "titleFa": "سکه پارسیان ۱.۲ گرمی",
-      "priceTomans": 30104280,
+      "priceTomans": 29977680,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1568,7 +1536,7 @@
     "parsian_1500": {
       "symbol": "parsian_1500",
       "titleFa": "سکه پارسیان ۱.۵ گرمی",
-      "priceTomans": 37615350,
+      "priceTomans": 37457100,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1576,7 +1544,7 @@
     "parsian_2000": {
       "symbol": "parsian_2000",
       "titleFa": "سکه پارسیان ۲ گرمی",
-      "priceTomans": 50133800,
+      "priceTomans": 49922800,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1586,7 +1554,7 @@
     {
       "symbol": "18ayar",
       "titleFa": "طلای ۱۸ عیار (هر گرم)",
-      "priceTomans": 25036900,
+      "priceTomans": 24931400,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1594,7 +1562,7 @@
     {
       "symbol": "24ayar",
       "titleFa": "طلای ۲۴ عیار (هر گرم)",
-      "priceTomans": 33382200,
+      "priceTomans": 33241600,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1602,7 +1570,7 @@
     {
       "symbol": "sekkeh",
       "titleFa": "سکه تمام بهار آزادی (امامی)",
-      "priceTomans": 252260000,
+      "priceTomans": 251620000,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1610,7 +1578,7 @@
     {
       "symbol": "bahar",
       "titleFa": "سکه بهار آزادی (طرح قدیم)",
-      "priceTomans": 246500000,
+      "priceTomans": 246390000,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1618,7 +1586,7 @@
     {
       "symbol": "nim",
       "titleFa": "نیم سکه بهار آزادی",
-      "priceTomans": 130270000,
+      "priceTomans": 130530000,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1626,7 +1594,7 @@
     {
       "symbol": "rob",
       "titleFa": "ربع سکه بهار آزادی",
-      "priceTomans": 72430000,
+      "priceTomans": 72270000,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1642,7 +1610,7 @@
     {
       "symbol": "abshodeh",
       "titleFa": "طلای آب‌شده (مثقال)",
-      "priceTomans": 108454000,
+      "priceTomans": 107963000,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
@@ -1650,7 +1618,7 @@
     {
       "symbol": "usd",
       "titleFa": "دلار آمریکا (آزاد)",
-      "priceTomans": 289500,
+      "priceTomans": 289710,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1666,7 +1634,7 @@
     {
       "symbol": "eur",
       "titleFa": "یورو اروپا",
-      "priceTomans": 310700,
+      "priceTomans": 311220,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1674,7 +1642,7 @@
     {
       "symbol": "gbp",
       "titleFa": "پوند انگلیس",
-      "priceTomans": 370720,
+      "priceTomans": 371270,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1682,7 +1650,7 @@
     {
       "symbol": "aed",
       "titleFa": "درهم امارات",
-      "priceTomans": 79093,
+      "priceTomans": 79234,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1690,7 +1658,7 @@
     {
       "symbol": "try",
       "titleFa": "لیر ترکیه",
-      "priceTomans": 5630,
+      "priceTomans": 5640,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1698,7 +1666,7 @@
     {
       "symbol": "cad",
       "titleFa": "دلار کانادا",
-      "priceTomans": 202070,
+      "priceTomans": 202340,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1706,7 +1674,7 @@
     {
       "symbol": "aud",
       "titleFa": "دلار استرالیا",
-      "priceTomans": 188460,
+      "priceTomans": 189320,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1714,7 +1682,7 @@
     {
       "symbol": "cny",
       "titleFa": "یوان چین",
-      "priceTomans": 43240,
+      "priceTomans": 43490,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1722,7 +1690,7 @@
     {
       "symbol": "kwd",
       "titleFa": "دینار کویت",
-      "priceTomans": 930110,
+      "priceTomans": 931590,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1738,71 +1706,71 @@
     {
       "symbol": "btc",
       "titleFa": "بیت کوین - تومان (BTC)",
-      "priceTomans": 14144477349,
-      "changePercentage24h": 3.56,
+      "priceTomans": 14398530210,
+      "changePercentage24h": 4.93,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "eth",
       "titleFa": "اتریوم - تومان (ETH)",
-      "priceTomans": 453492229,
-      "changePercentage24h": 2.54,
+      "priceTomans": 460045683,
+      "changePercentage24h": 2.97,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "sol",
       "titleFa": "سولانا - تومان (SOL)",
-      "priceTomans": 17571133,
-      "changePercentage24h": 2.6,
+      "priceTomans": 17922014,
+      "changePercentage24h": 4.09,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "trx",
       "titleFa": "ترون - تومان (TRX)",
-      "priceTomans": 83870,
-      "changePercentage24h": 1.3,
+      "priceTomans": 83634,
+      "changePercentage24h": 0.94,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "doge",
       "titleFa": "دوج کوین - تومان (DOGE)",
-      "priceTomans": 14531,
-      "changePercentage24h": 0.91,
+      "priceTomans": 14720,
+      "changePercentage24h": 1.71,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "ada",
       "titleFa": "کاردانو - تومان (ADA)",
-      "priceTomans": 37830,
-      "changePercentage24h": 2.46,
+      "priceTomans": 38268,
+      "changePercentage24h": 3.43,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "xrp",
       "titleFa": "ریپل - تومان (XRP)",
-      "priceTomans": 232242,
-      "changePercentage24h": 3.96,
+      "priceTomans": 238500,
+      "changePercentage24h": 5.8,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "ons",
       "titleFa": "انس جهانی طلا (دلار)",
-      "priceTomans": 3603,
-      "changePercentage24h": 0.27,
+      "priceTomans": 3639,
+      "changePercentage24h": 0.0,
       "category": "gold",
       "source": "TGJU"
     },
     {
       "symbol": "parsian_100",
       "titleFa": "سکه پارسیان ۱۰۰ سوت",
-      "priceTomans": 2563690,
+      "priceTomans": 2553140,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1810,7 +1778,7 @@
     {
       "symbol": "parsian_1000",
       "titleFa": "سکه پارسیان ۱ گرمی (۱۰۰۰ سوت)",
-      "priceTomans": 25096900,
+      "priceTomans": 24991400,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1818,7 +1786,7 @@
     {
       "symbol": "parsian_1200",
       "titleFa": "سکه پارسیان ۱.۲ گرمی",
-      "priceTomans": 30104280,
+      "priceTomans": 29977680,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1826,7 +1794,7 @@
     {
       "symbol": "parsian_1500",
       "titleFa": "سکه پارسیان ۱.۵ گرمی",
-      "priceTomans": 37615350,
+      "priceTomans": 37457100,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1834,7 +1802,7 @@
     {
       "symbol": "parsian_200",
       "titleFa": "سکه پارسیان ۲۰۰ سوت",
-      "priceTomans": 5067380,
+      "priceTomans": 5046280,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1842,7 +1810,7 @@
     {
       "symbol": "parsian_2000",
       "titleFa": "سکه پارسیان ۲ گرمی",
-      "priceTomans": 50133800,
+      "priceTomans": 49922800,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1850,7 +1818,7 @@
     {
       "symbol": "parsian_300",
       "titleFa": "سکه پارسیان ۳۰۰ سوت",
-      "priceTomans": 7571070,
+      "priceTomans": 7539420,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1858,7 +1826,7 @@
     {
       "symbol": "parsian_400",
       "titleFa": "سکه پارسیان ۴۰۰ سوت",
-      "priceTomans": 10074760,
+      "priceTomans": 10032560,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1866,7 +1834,7 @@
     {
       "symbol": "parsian_500",
       "titleFa": "سکه پارسیان ۵۰۰ سوت (نیم گرم)",
-      "priceTomans": 12578450,
+      "priceTomans": 12525700,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1874,7 +1842,7 @@
     {
       "symbol": "parsian_600",
       "titleFa": "سکه پارسیان ۶۰۰ سوت",
-      "priceTomans": 15082140,
+      "priceTomans": 15018840,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1882,7 +1850,7 @@
     {
       "symbol": "parsian_700",
       "titleFa": "سکه پارسیان ۷۰۰ سوت",
-      "priceTomans": 17585830,
+      "priceTomans": 17511980,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1890,7 +1858,7 @@
     {
       "symbol": "parsian_800",
       "titleFa": "سکه پارسیان ۸۰۰ سوت",
-      "priceTomans": 20089520,
+      "priceTomans": 20005120,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1898,7 +1866,7 @@
     {
       "symbol": "parsian_900",
       "titleFa": "سکه پارسیان ۹۰۰ سوت",
-      "priceTomans": 22593210,
+      "priceTomans": 22498260,
       "changePercentage24h": 0.0,
       "category": "gold",
       "source": "Formula Derived (Spot 18k Gold)"
@@ -1906,7 +1874,7 @@
     {
       "symbol": "amd",
       "titleFa": "درام ارمنستان",
-      "priceTomans": 811,
+      "priceTomans": 789,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1914,7 +1882,7 @@
     {
       "symbol": "azn",
       "titleFa": "منات آذربایجان",
-      "priceTomans": 170460,
+      "priceTomans": 170780,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1922,7 +1890,7 @@
     {
       "symbol": "chf",
       "titleFa": "فرانک سوئیس",
-      "priceTomans": 335570,
+      "priceTomans": 336250,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1930,7 +1898,7 @@
     {
       "symbol": "gel",
       "titleFa": "لاری گرجستان",
-      "priceTomans": 111980,
+      "priceTomans": 112180,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1938,7 +1906,7 @@
     {
       "symbol": "inr",
       "titleFa": "روپیه هند",
-      "priceTomans": 3127,
+      "priceTomans": 3128,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1946,7 +1914,7 @@
     {
       "symbol": "jpy",
       "titleFa": "صد ین ژاپن",
-      "priceTomans": 179605,
+      "priceTomans": 179568,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1954,7 +1922,7 @@
     {
       "symbol": "omr",
       "titleFa": "ریال عمان",
-      "priceTomans": 754230,
+      "priceTomans": 755560,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1970,7 +1938,7 @@
     {
       "symbol": "qar",
       "titleFa": "ریال قطر",
-      "priceTomans": 78720,
+      "priceTomans": 79050,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1978,7 +1946,7 @@
     {
       "symbol": "rub",
       "titleFa": "روبل روسیه",
-      "priceTomans": 3509,
+      "priceTomans": 3544,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1986,7 +1954,7 @@
     {
       "symbol": "sar",
       "titleFa": "ریال عربستان",
-      "priceTomans": 77311,
+      "priceTomans": 77449,
       "changePercentage24h": 0.0,
       "category": "fiat",
       "source": "TGJU"
@@ -1994,8 +1962,8 @@
     {
       "symbol": "1bbabydoge",
       "titleFa": "۱میلیارد بیبی دوج - تومان (1BBABYDOGE)",
-      "priceTomans": 64336,
-      "changePercentage24h": 1.94,
+      "priceTomans": 64999,
+      "changePercentage24h": 2.99,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2019,7 +1987,7 @@
       "symbol": "a",
       "titleFa": "والتا - تومان (A)",
       "priceTomans": 16345,
-      "changePercentage24h": 1.42,
+      "changePercentage24h": 1.2,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2027,23 +1995,23 @@
       "symbol": "aave",
       "titleFa": "آوه - تومان (AAVE)",
       "priceTomans": 27434816,
-      "changePercentage24h": 1.71,
+      "changePercentage24h": 1.85,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "aevo",
       "titleFa": "آئوو - تومان (AEVO)",
-      "priceTomans": 4139,
-      "changePercentage24h": -0.84,
+      "priceTomans": 4394,
+      "changePercentage24h": 5.27,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "agld",
       "titleFa": "ادونچر گلد - تومان (AGLD)",
-      "priceTomans": 31176,
-      "changePercentage24h": 0.79,
+      "priceTomans": 31000,
+      "changePercentage24h": -1.6,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2051,7 +2019,7 @@
       "symbol": "aioz",
       "titleFa": "آیوز نتورک - تومان (AIOZ)",
       "priceTomans": 18120,
-      "changePercentage24h": 3.86,
+      "changePercentage24h": 2.69,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2059,15 +2027,15 @@
       "symbol": "aixbt",
       "titleFa": "ای‌آی‌ایکس‌بی‌تی - تومان (AIXBT)",
       "priceTomans": 3098,
-      "changePercentage24h": 0.65,
+      "changePercentage24h": -0.23,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "algo",
       "titleFa": "الگورند - تومان (ALGO)",
-      "priceTomans": 32561,
-      "changePercentage24h": 2.3,
+      "priceTomans": 32926,
+      "changePercentage24h": 5.06,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2075,31 +2043,31 @@
       "symbol": "alice",
       "titleFa": "آلیس - تومان (ALICE)",
       "priceTomans": 24233,
-      "changePercentage24h": 1.51,
+      "changePercentage24h": 3.31,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "ape",
       "titleFa": "ایپ کوین - تومان (APE)",
-      "priceTomans": 14565,
-      "changePercentage24h": -1.75,
+      "priceTomans": 14711,
+      "changePercentage24h": 0.97,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "apt",
       "titleFa": "اپتوس - تومان (APT)",
-      "priceTomans": 106006,
-      "changePercentage24h": 0.35,
+      "priceTomans": 102736,
+      "changePercentage24h": -2.74,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "arb",
       "titleFa": "اربیتروم - تومان (ARB)",
-      "priceTomans": 31180,
-      "changePercentage24h": 0.71,
+      "priceTomans": 31706,
+      "changePercentage24h": 2.36,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2115,31 +2083,23 @@
       "symbol": "ath",
       "titleFa": "ایتیر - تومان (ATH)",
       "priceTomans": 803,
-      "changePercentage24h": 3.36,
+      "changePercentage24h": -0.32,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "atom",
       "titleFa": "کازماس - تومان (ATOM)",
-      "priceTomans": 276436,
-      "changePercentage24h": 0.31,
+      "priceTomans": 285033,
+      "changePercentage24h": 4.13,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "avax",
       "titleFa": "اوالانچ - تومان (AVAX)",
-      "priceTomans": 1733903,
-      "changePercentage24h": -1.41,
-      "category": "crypto",
-      "source": "Wallex"
-    },
-    {
-      "symbol": "avnt",
-      "titleFa": "اوانتیس - تومان (AVNT)",
-      "priceTomans": 15305,
-      "changePercentage24h": 0.0,
+      "priceTomans": 1725503,
+      "changePercentage24h": 1.7,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2147,39 +2107,39 @@
       "symbol": "band",
       "titleFa": "بند - تومان (BAND)",
       "priceTomans": 37630,
-      "changePercentage24h": -0.31,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "bank",
       "titleFa": "لورنزو پروتکل - تومان (BANK)",
-      "priceTomans": 3859,
-      "changePercentage24h": 3.99,
+      "priceTomans": 3890,
+      "changePercentage24h": 3.57,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "bat",
       "titleFa": "بیسیک اتنشن توکن - تومان (BAT)",
-      "priceTomans": 18350,
-      "changePercentage24h": -3.42,
+      "priceTomans": 20300,
+      "changePercentage24h": 10.63,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "bch",
       "titleFa": "بیت کوین کش - تومان (BCH)",
-      "priceTomans": 53307133,
-      "changePercentage24h": 0.64,
+      "priceTomans": 53613492,
+      "changePercentage24h": 0.77,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "bico",
       "titleFa": "بایکونومی - تومان (BICO)",
-      "priceTomans": 2098,
-      "changePercentage24h": 1.6,
+      "priceTomans": 2075,
+      "changePercentage24h": 0.73,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2194,16 +2154,16 @@
     {
       "symbol": "bnb",
       "titleFa": "بایننس کوین - تومان (BNB)",
-      "priceTomans": 133788455,
-      "changePercentage24h": 1.31,
+      "priceTomans": 136077004,
+      "changePercentage24h": 2.94,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "bome",
       "titleFa": " بوک آف میم - تومان (BOME)",
-      "priceTomans": 125,
-      "changePercentage24h": 1.38,
+      "priceTomans": 126,
+      "changePercentage24h": 1.12,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2211,7 +2171,7 @@
       "symbol": "bonk",
       "titleFa": "بونک - تومان (BONK)",
       "priceTomans": 1,
-      "changePercentage24h": -2.54,
+      "changePercentage24h": 0.82,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2219,79 +2179,79 @@
       "symbol": "cake",
       "titleFa": "پنکیک سواپ - تومان (CAKE)",
       "priceTomans": 430000,
-      "changePercentage24h": 1.63,
+      "changePercentage24h": 1.97,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "cati",
       "titleFa": "کتیزن - تومان (CATI)",
-      "priceTomans": 12312,
-      "changePercentage24h": 11.93,
+      "priceTomans": 12500,
+      "changePercentage24h": 13.64,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "celr",
       "titleFa": "سلر نتورک - تومان (CELR)",
-      "priceTomans": 467,
-      "changePercentage24h": 7.6,
+      "priceTomans": 470,
+      "changePercentage24h": 8.29,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "chz",
       "titleFa": "چیلیز - تومان (CHZ)",
-      "priceTomans": 1926,
-      "changePercentage24h": 3.33,
+      "priceTomans": 1969,
+      "changePercentage24h": 5.18,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "cookie",
       "titleFa": "کوکی - تومان (COOKIE)",
-      "priceTomans": 1907,
-      "changePercentage24h": 8.23,
+      "priceTomans": 1883,
+      "changePercentage24h": 4.44,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "copxon",
       "titleFa": "گواهی مس دیجیتال - تومان (COPXON)",
-      "priceTomans": 18418500,
-      "changePercentage24h": 0.24,
+      "priceTomans": 18799999,
+      "changePercentage24h": 1.36,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "crv",
       "titleFa": "کرو دائو توکن - تومان (CRV)",
-      "priceTomans": 38275,
-      "changePercentage24h": -3.48,
+      "priceTomans": 38929,
+      "changePercentage24h": -2.03,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "cvc",
       "titleFa": "سیویک - تومان (CVC)",
-      "priceTomans": 2836,
-      "changePercentage24h": -1.95,
+      "priceTomans": 2756,
+      "changePercentage24h": -4.71,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "dash",
       "titleFa": "دَش - تومان (DASH)",
-      "priceTomans": 8577585,
-      "changePercentage24h": 0.81,
+      "priceTomans": 8812900,
+      "changePercentage24h": 5.13,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "dexe",
       "titleFa": "دکسی - تومان (DEXE)",
-      "priceTomans": 248477,
-      "changePercentage24h": -2.04,
+      "priceTomans": 253000,
+      "changePercentage24h": 1.71,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2299,23 +2259,23 @@
       "symbol": "dogs",
       "titleFa": "داگز - تومان (DOGS)",
       "priceTomans": 6,
-      "changePercentage24h": 0.63,
+      "changePercentage24h": 3.37,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "dot",
       "titleFa": "پولکادات - تومان (DOT)",
-      "priceTomans": 160863,
-      "changePercentage24h": 0.0,
+      "priceTomans": 163204,
+      "changePercentage24h": 0.61,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "dydx",
       "titleFa": "دی وای دی ایکس - تومان (DYDX)",
-      "priceTomans": 15776,
-      "changePercentage24h": -0.33,
+      "priceTomans": 16056,
+      "changePercentage24h": 2.92,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2323,7 +2283,7 @@
       "symbol": "edu",
       "titleFa": "اوپن کامپوس - تومان (EDU)",
       "priceTomans": 10423,
-      "changePercentage24h": 3.65,
+      "changePercentage24h": 2.4,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2339,23 +2299,23 @@
       "symbol": "eigen",
       "titleFa": "آیگن لیر - تومان (EIGEN)",
       "priceTomans": 20486,
-      "changePercentage24h": -5.16,
+      "changePercentage24h": -4.34,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "ena",
       "titleFa": "اتنا - تومان (ENA)",
-      "priceTomans": 37400,
-      "changePercentage24h": 0.3,
+      "priceTomans": 38210,
+      "changePercentage24h": 4.56,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "enj",
       "titleFa": "انجین کوین - تومان (ENJ)",
-      "priceTomans": 4488,
-      "changePercentage24h": -0.95,
+      "priceTomans": 4567,
+      "changePercentage24h": 0.02,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2363,7 +2323,7 @@
       "symbol": "etc",
       "titleFa": "اتریوم کلاسیک - تومان (ETC)",
       "priceTomans": 1448348,
-      "changePercentage24h": 1.22,
+      "changePercentage24h": -0.54,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2378,64 +2338,64 @@
     {
       "symbol": "fet",
       "titleFa": "فچ ای‌آی - تومان (FET)",
-      "priceTomans": 23490,
-      "changePercentage24h": -0.11,
+      "priceTomans": 23627,
+      "changePercentage24h": 0.97,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "fil",
       "titleFa": "فایل کوین - تومان (FIL)",
-      "priceTomans": 129742,
-      "changePercentage24h": -2.88,
+      "priceTomans": 129516,
+      "changePercentage24h": -0.42,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "floki",
       "titleFa": "فلوکی اینو - تومان (FLOKI)",
-      "priceTomans": 4,
-      "changePercentage24h": -0.35,
+      "priceTomans": 5,
+      "changePercentage24h": 0.28,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "flow",
       "titleFa": "فلو - تومان (FLOW)",
-      "priceTomans": 3950,
-      "changePercentage24h": 14.16,
+      "priceTomans": 3993,
+      "changePercentage24h": 9.4,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "flr",
       "titleFa": "فلِر - تومان (FLR)",
-      "priceTomans": 1173,
-      "changePercentage24h": 2.18,
+      "priceTomans": 1167,
+      "changePercentage24h": 1.66,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "form",
       "titleFa": "فور - تومان (FORM)",
-      "priceTomans": 39428,
-      "changePercentage24h": 5.62,
+      "priceTomans": 40079,
+      "changePercentage24h": 7.48,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "gala",
       "titleFa": "گالا - تومان (GALA)",
-      "priceTomans": 303,
-      "changePercentage24h": 16.09,
+      "priceTomans": 277,
+      "changePercentage24h": 6.13,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "giggle",
       "titleFa": "گیگل فاند - تومان (GIGGLE)",
-      "priceTomans": 5460907,
-      "changePercentage24h": 20.07,
+      "priceTomans": 4623424,
+      "changePercentage24h": 1.66,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2443,15 +2403,15 @@
       "symbol": "gmt",
       "titleFa": "استپ اِن - تومان (GMT)",
       "priceTomans": 1277,
-      "changePercentage24h": 2.65,
+      "changePercentage24h": 0.95,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "gram",
       "titleFa": "گرام - تومان (GRAM)",
-      "priceTomans": 215011,
-      "changePercentage24h": 0.47,
+      "priceTomans": 216009,
+      "changePercentage24h": 3.22,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2466,16 +2426,16 @@
     {
       "symbol": "hbar",
       "titleFa": "هدرا هشگراف - تومان (HBAR)",
-      "priceTomans": 13604,
-      "changePercentage24h": 3.19,
+      "priceTomans": 14007,
+      "changePercentage24h": 3.76,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "hmstr",
       "titleFa": "همستر کامبت - تومان (HMSTR)",
-      "priceTomans": 29,
-      "changePercentage24h": 2.11,
+      "priceTomans": 30,
+      "changePercentage24h": 4.98,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2490,8 +2450,8 @@
     {
       "symbol": "hype",
       "titleFa": "هایپر لیکویید - تومان (HYPE)",
-      "priceTomans": 20144841,
-      "changePercentage24h": 1.76,
+      "priceTomans": 20460390,
+      "changePercentage24h": 1.66,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2499,7 +2459,7 @@
       "symbol": "icp",
       "titleFa": "اینترنت کامپیوتر - تومان (ICP)",
       "priceTomans": 416702,
-      "changePercentage24h": 0.23,
+      "changePercentage24h": -0.77,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2507,7 +2467,7 @@
       "symbol": "imx",
       "titleFa": "ایمیوتبل - تومان (IMX)",
       "priceTomans": 21000,
-      "changePercentage24h": 6.58,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2522,31 +2482,23 @@
     {
       "symbol": "jst",
       "titleFa": "جاست - تومان (JST)",
-      "priceTomans": 49413,
-      "changePercentage24h": 0.23,
+      "priceTomans": 49448,
+      "changePercentage24h": 0.3,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "jup",
       "titleFa": "ژوپیتر - تومان (JUP)",
-      "priceTomans": 57389,
-      "changePercentage24h": -3.19,
+      "priceTomans": 57806,
+      "changePercentage24h": -2.49,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "kaia",
       "titleFa": "کایا - تومان (KAIA)",
-      "priceTomans": 7495,
-      "changePercentage24h": 0.0,
-      "category": "crypto",
-      "source": "Wallex"
-    },
-    {
-      "symbol": "kaito",
-      "titleFa": "کایتو - تومان (KAITO)",
-      "priceTomans": 31852,
+      "priceTomans": 7764,
       "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
@@ -2554,8 +2506,8 @@
     {
       "symbol": "kas",
       "titleFa": "کسپا - تومان (KAS)",
-      "priceTomans": 6947,
-      "changePercentage24h": 5.26,
+      "priceTomans": 7083,
+      "changePercentage24h": 7.32,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2563,7 +2515,7 @@
       "symbol": "kmno",
       "titleFa": "کامینو فایننس - تومان (KMNO)",
       "priceTomans": 4800,
-      "changePercentage24h": -3.88,
+      "changePercentage24h": -4.0,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2571,47 +2523,39 @@
       "symbol": "layer",
       "titleFa": "سولیر - تومان (LAYER)",
       "priceTomans": 10129,
-      "changePercentage24h": 1.27,
+      "changePercentage24h": 0.44,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "linea",
       "titleFa": "لینیا - تومان (LINEA)",
-      "priceTomans": 473,
-      "changePercentage24h": 0.42,
+      "priceTomans": 487,
+      "changePercentage24h": 1.67,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "link",
       "titleFa": "چین لینک - تومان (LINK)",
-      "priceTomans": 2260404,
-      "changePercentage24h": 1.17,
-      "category": "crypto",
-      "source": "Wallex"
-    },
-    {
-      "symbol": "lpt",
-      "titleFa": "لایوپیر - تومان (LPT)",
-      "priceTomans": 210327,
-      "changePercentage24h": 0.84,
+      "priceTomans": 2309968,
+      "changePercentage24h": 2.15,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "lrc",
       "titleFa": "لوپرینگ - تومان (LRC)",
-      "priceTomans": 1564,
-      "changePercentage24h": 0.41,
+      "priceTomans": 1588,
+      "changePercentage24h": 1.92,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "ltc",
       "titleFa": "لایت کوین - تومان (LTC)",
-      "priceTomans": 12394716,
-      "changePercentage24h": 1.14,
+      "priceTomans": 12383285,
+      "changePercentage24h": 1.54,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2626,8 +2570,8 @@
     {
       "symbol": "major",
       "titleFa": "میجر - تومان (MAJOR)",
-      "priceTomans": 5333,
-      "changePercentage24h": -7.89,
+      "priceTomans": 5615,
+      "changePercentage24h": 2.07,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2643,15 +2587,15 @@
       "symbol": "mask",
       "titleFa": "ماسک نتورک - تومان (MASK)",
       "priceTomans": 64506,
-      "changePercentage24h": 1.22,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "meme",
       "titleFa": "میم کوین - تومان (MEME)",
-      "priceTomans": 109,
-      "changePercentage24h": 7.92,
+      "priceTomans": 107,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2666,32 +2610,24 @@
     {
       "symbol": "mmt",
       "titleFa": "مومنتوم - تومان (MMT)",
-      "priceTomans": 46078,
-      "changePercentage24h": 5.99,
-      "category": "crypto",
-      "source": "Wallex"
-    },
-    {
-      "symbol": "mnt",
-      "titleFa": "منتل - تومان (MNT)",
-      "priceTomans": 56325,
-      "changePercentage24h": 0.0,
+      "priceTomans": 44000,
+      "changePercentage24h": -1.62,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "morpho",
       "titleFa": "مورفو - تومان (MORPHO)",
-      "priceTomans": 437000,
-      "changePercentage24h": -2.76,
+      "priceTomans": 449000,
+      "changePercentage24h": -0.09,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "near",
       "titleFa": "نیر پروتکل - تومان (NEAR)",
-      "priceTomans": 636361,
-      "changePercentage24h": -0.33,
+      "priceTomans": 660000,
+      "changePercentage24h": 2.43,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2699,7 +2635,7 @@
       "symbol": "neiro",
       "titleFa": "نیرو - تومان (NEIRO)",
       "priceTomans": 12,
-      "changePercentage24h": 0.0,
+      "changePercentage24h": 2.31,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2714,24 +2650,24 @@
     {
       "symbol": "not",
       "titleFa": "نات کوین - تومان (NOT)",
-      "priceTomans": 83,
-      "changePercentage24h": 3.37,
+      "priceTomans": 84,
+      "changePercentage24h": -3.47,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "ondo",
       "titleFa": "اوندو - تومان (ONDO)",
-      "priceTomans": 48063,
-      "changePercentage24h": 2.52,
+      "priceTomans": 47500,
+      "changePercentage24h": -1.3,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "one",
       "titleFa": "هارمونی - تومان (ONE)",
-      "priceTomans": 260,
-      "changePercentage24h": -0.8,
+      "priceTomans": 265,
+      "changePercentage24h": 2.36,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2739,31 +2675,23 @@
       "symbol": "osmo",
       "titleFa": "اوسموسیس - تومان (OSMO)",
       "priceTomans": 6790,
-      "changePercentage24h": -2.99,
+      "changePercentage24h": 3.02,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "paxg",
       "titleFa": "پکس گلد - تومان (PAXG)",
-      "priceTomans": 1055716291,
-      "changePercentage24h": 0.44,
+      "priceTomans": 1046400987,
+      "changePercentage24h": -0.45,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "pengu",
       "titleFa": "پاجی پنگوئن - تومان (PENGU)",
-      "priceTomans": 976,
-      "changePercentage24h": 3.17,
-      "category": "crypto",
-      "source": "Wallex"
-    },
-    {
-      "symbol": "people",
-      "titleFa": "کانستیتوشن دائو - تومان (PEOPLE)",
-      "priceTomans": 1221,
-      "changePercentage24h": 0.0,
+      "priceTomans": 982,
+      "changePercentage24h": 2.19,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2771,39 +2699,39 @@
       "symbol": "pepe",
       "titleFa": "پپه - تومان (PEPE)",
       "priceTomans": 1,
-      "changePercentage24h": -0.35,
+      "changePercentage24h": 0.24,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "pol",
       "titleFa": "پل (متیک) - تومان (POL)",
-      "priceTomans": 16823,
-      "changePercentage24h": 2.77,
+      "priceTomans": 16713,
+      "changePercentage24h": -0.11,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "pols",
       "titleFa": "پولکا استارتر - تومان (POLS)",
-      "priceTomans": 9859,
-      "changePercentage24h": 0.0,
+      "priceTomans": 9691,
+      "changePercentage24h": -1.32,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "prove",
       "titleFa": "ساکسینکت - تومان (PROVE)",
-      "priceTomans": 31282,
-      "changePercentage24h": 5.28,
+      "priceTomans": 31204,
+      "changePercentage24h": 5.02,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "pump",
       "titleFa": "پامپ فان - تومان (PUMP)",
-      "priceTomans": 877,
-      "changePercentage24h": 11.58,
+      "priceTomans": 941,
+      "changePercentage24h": 16.89,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2818,16 +2746,16 @@
     {
       "symbol": "ray",
       "titleFa": "ریدیوم - تومان (RAY)",
-      "priceTomans": 370996,
-      "changePercentage24h": 3.19,
+      "priceTomans": 376884,
+      "changePercentage24h": -1.38,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "render",
       "titleFa": "رندر - تومان (RENDER)",
-      "priceTomans": 305133,
-      "changePercentage24h": -0.66,
+      "priceTomans": 311288,
+      "changePercentage24h": 1.34,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2835,39 +2763,39 @@
       "symbol": "rune",
       "titleFa": "ثور چین - تومان (RUNE)",
       "priceTomans": 138941,
-      "changePercentage24h": 2.12,
+      "changePercentage24h": 0.41,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "s",
       "titleFa": "سونیک - تومان (S)",
-      "priceTomans": 7355,
-      "changePercentage24h": -1.78,
+      "priceTomans": 7404,
+      "changePercentage24h": 0.27,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "sahara",
       "titleFa": "ساهارا ای‌آی - تومان (SAHARA)",
-      "priceTomans": 1095,
-      "changePercentage24h": 1.01,
+      "priceTomans": 1111,
+      "changePercentage24h": 2.49,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "sand",
       "titleFa": "سندباکس - تومان (SAND)",
-      "priceTomans": 8243,
-      "changePercentage24h": 3.02,
+      "priceTomans": 8443,
+      "changePercentage24h": 4.73,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "sei",
       "titleFa": "سی - تومان (SEI)",
-      "priceTomans": 9107,
-      "changePercentage24h": 3.09,
+      "priceTomans": 8855,
+      "changePercentage24h": -0.85,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2875,7 +2803,7 @@
       "symbol": "shib",
       "titleFa": "شیبا - تومان (SHIB)",
       "priceTomans": 1,
-      "changePercentage24h": 0.58,
+      "changePercentage24h": 1.78,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2883,23 +2811,31 @@
       "symbol": "skl",
       "titleFa": "اسکیل - تومان (SKL)",
       "priceTomans": 691,
-      "changePercentage24h": 1.47,
+      "changePercentage24h": 1.32,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "sky",
       "titleFa": "اسکای - تومان (SKY)",
-      "priceTomans": 12418,
-      "changePercentage24h": -3.65,
+      "priceTomans": 12790,
+      "changePercentage24h": -0.77,
+      "category": "crypto",
+      "source": "Wallex"
+    },
+    {
+      "symbol": "slp",
+      "titleFa": "اسموث لاو پوشن - تومان (SLP)",
+      "priceTomans": 109,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "slvon",
       "titleFa": "گواهی نقره دیجیتال - تومان (SLVON)",
-      "priceTomans": 11150056,
-      "changePercentage24h": 1.0,
+      "priceTomans": 11154060,
+      "changePercentage24h": 1.07,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2907,31 +2843,31 @@
       "symbol": "soon",
       "titleFa": "سون - تومان (SOON)",
       "priceTomans": 55167,
-      "changePercentage24h": 0.29,
+      "changePercentage24h": -1.43,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "strk",
       "titleFa": "استارک نت - تومان (STRK)",
-      "priceTomans": 18985,
-      "changePercentage24h": 19.07,
+      "priceTomans": 19260,
+      "changePercentage24h": 23.04,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "sui",
       "titleFa": "سالمونشن - تومان (SUI)",
-      "priceTomans": 166699,
-      "changePercentage24h": 0.24,
+      "priceTomans": 171009,
+      "changePercentage24h": 3.38,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "super",
       "titleFa": "سوپرورس - تومان (SUPER)",
-      "priceTomans": 26000,
-      "changePercentage24h": 0.0,
+      "priceTomans": 26764,
+      "changePercentage24h": 0.92,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2939,7 +2875,7 @@
       "symbol": "sushi",
       "titleFa": "سوشی سواپ - تومان (SUSHI)",
       "priceTomans": 38825,
-      "changePercentage24h": 2.28,
+      "changePercentage24h": 0.35,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -2947,71 +2883,63 @@
       "symbol": "syrup",
       "titleFa": "میپل فایننس - تومان (SYRUP)",
       "priceTomans": 19999,
-      "changePercentage24h": 5.65,
+      "changePercentage24h": 5.56,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "t",
       "titleFa": "ترشولد - تومان (T)",
-      "priceTomans": 1019,
-      "changePercentage24h": 16.32,
+      "priceTomans": 979,
+      "changePercentage24h": -3.93,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "tao",
       "titleFa": "بیتنسور - تومان (TAO)",
-      "priceTomans": 49300045,
-      "changePercentage24h": 0.47,
+      "priceTomans": 49677615,
+      "changePercentage24h": 1.24,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "tia",
       "titleFa": "سلستیا - تومان (TIA)",
-      "priceTomans": 71250,
-      "changePercentage24h": 1.58,
+      "priceTomans": 70333,
+      "changePercentage24h": -2.15,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "tnsr",
       "titleFa": "تنسور - تومان (TNSR)",
-      "priceTomans": 3880,
-      "changePercentage24h": -2.41,
+      "priceTomans": 3979,
+      "changePercentage24h": 4.71,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "toshi",
       "titleFa": "توشی - تومان (TOSHI)",
-      "priceTomans": 19,
-      "changePercentage24h": 3.68,
+      "priceTomans": 20,
+      "changePercentage24h": -2.83,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "trb",
       "titleFa": "تلور - تومان (TRB)",
-      "priceTomans": 3572823,
-      "changePercentage24h": 3.79,
+      "priceTomans": 3541671,
+      "changePercentage24h": 1.0,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "turbo",
       "titleFa": "توربو - تومان (TURBO)",
-      "priceTomans": 140,
-      "changePercentage24h": 6.87,
-      "category": "crypto",
-      "source": "Wallex"
-    },
-    {
-      "symbol": "uma",
-      "titleFa": "اوما - تومان (UMA)",
-      "priceTomans": 62496,
-      "changePercentage24h": -0.03,
+      "priceTomans": 138,
+      "changePercentage24h": 1.47,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -3019,23 +2947,23 @@
       "symbol": "ungon",
       "titleFa": "گواهی گاز طبیعی دیجیتال - تومان (UNGON)",
       "priceTomans": 2958912,
-      "changePercentage24h": -1.53,
+      "changePercentage24h": -1.44,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "uni",
       "titleFa": "یونی سوآپ - تومان (UNI)",
-      "priceTomans": 1277651,
-      "changePercentage24h": -0.29,
+      "priceTomans": 1301299,
+      "changePercentage24h": 1.53,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "usdc",
       "titleFa": "یو اس دی کوین - تومان (USDC)",
-      "priceTomans": 292390,
-      "changePercentage24h": 0.3,
+      "priceTomans": 292066,
+      "changePercentage24h": 0.31,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -3050,8 +2978,8 @@
     {
       "symbol": "usoon",
       "titleFa": "گواهی نفت دیجیتال - تومان (USOON)",
-      "priceTomans": 40642023,
-      "changePercentage24h": 1.19,
+      "priceTomans": 39927983,
+      "changePercentage24h": 0.38,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -3059,31 +2987,31 @@
       "symbol": "virtual",
       "titleFa": "ویرچوال پروتکل - تومان (VIRTUAL)",
       "priceTomans": 96335,
-      "changePercentage24h": 5.12,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "w",
       "titleFa": "W - تومان (W)",
-      "priceTomans": 1857,
-      "changePercentage24h": 0.49,
+      "priceTomans": 1866,
+      "changePercentage24h": 0.97,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "wld",
       "titleFa": "ورلد کوین - تومان (WLD)",
-      "priceTomans": 75000,
-      "changePercentage24h": 1.33,
+      "priceTomans": 77500,
+      "changePercentage24h": 3.19,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "xaut",
       "titleFa": "تترگلد - تومان (XAUT)",
-      "priceTomans": 1056360897,
-      "changePercentage24h": 0.65,
+      "priceTomans": 1056822422,
+      "changePercentage24h": 0.39,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -3098,16 +3026,16 @@
     {
       "symbol": "xmr",
       "titleFa": "مونرو - تومان (XMR)",
-      "priceTomans": 114000000,
-      "changePercentage24h": 16.92,
+      "priceTomans": 110099898,
+      "changePercentage24h": 12.92,
       "category": "crypto",
       "source": "Wallex"
     },
     {
       "symbol": "xpl",
       "titleFa": "پلاسما - تومان (XPL)",
-      "priceTomans": 7285,
-      "changePercentage24h": -2.23,
+      "priceTomans": 7117,
+      "changePercentage24h": -4.48,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -3130,8 +3058,8 @@
     {
       "symbol": "zec",
       "titleFa": "زی کش - تومان (ZEC)",
-      "priceTomans": 220877658,
-      "changePercentage24h": 6.53,
+      "priceTomans": 237700000,
+      "changePercentage24h": 15.16,
       "category": "crypto",
       "source": "Wallex"
     },
@@ -3146,8 +3074,16 @@
     {
       "symbol": "zil",
       "titleFa": "زیلیکا - تومان (ZIL)",
-      "priceTomans": 316,
-      "changePercentage24h": 8.22,
+      "priceTomans": 304,
+      "changePercentage24h": -1.3,
+      "category": "crypto",
+      "source": "Wallex"
+    },
+    {
+      "symbol": "zora",
+      "titleFa": "زورا - تومان (ZORA)",
+      "priceTomans": 1065,
+      "changePercentage24h": 0.0,
       "category": "crypto",
       "source": "Wallex"
     }
