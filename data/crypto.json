@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2027-01-02T03:39:58.743800+00:00",
+  "updatedAt": "2027-01-02T10:53:54.494864+00:00",
   "count": 5,
   "items": [
     {
       "symbol": "usdt",
       "titleFa": "تتر (USDT)",
-      "priceTomans": 300301,
-      "changePercentage24h": -0.92,
+      "priceTomans": 293203,
+      "changePercentage24h": -3.11,
       "category": "crypto",
       "source": "Nobitex"
     },
     {
       "symbol": "btc",
       "titleFa": "بیت‌کوین (BTC)",
-      "priceTomans": 14029997312,
-      "changePercentage24h": -6.28,
+      "priceTomans": 13834877401,
+      "changePercentage24h": -7.82,
       "category": "crypto",
       "source": "Nobitex"
     },
     {
       "symbol": "eth",
       "titleFa": "اتریوم (ETH)",
-      "priceTomans": 457602608,
-      "changePercentage24h": -5.64,
+      "priceTomans": 448390958,
+      "changePercentage24h": -8.49,
       "category": "crypto",
       "source": "Nobitex"
     },
     {
       "symbol": "sol",
       "titleFa": "سولانا (SOL)",
-      "priceTomans": 17139646,
-      "changePercentage24h": -6.04,
+      "priceTomans": 16923824,
+      "changePercentage24h": -8.15,
       "category": "crypto",
       "source": "Nobitex"
     },
     {
       "symbol": "trx",
       "titleFa": "ترون (TRX)",
-      "priceTomans": 83725,
-      "changePercentage24h": -4.09,
+      "priceTomans": 83103,
+      "changePercentage24h": -4.98,
       "category": "crypto",
       "source": "Nobitex"
     }
